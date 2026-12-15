@@ -1,0 +1,4 @@
+dataset,users,items,train,validation,test,total,raw_matched,raw_text_changed,empty_after,chars_raw,chars_clean,train_user_median,unseen_items,sparsity,sha256,source
+baby,19445,7050,118551,20559,21682,160792,160792,69956,60,83272287,82878944,4.0,3,0.9988270827520429,4ef3a804bc2ab7d5882af2c9aba11230758885269c77dbad4e8998b8d02ddffa,https://snap.stanford.edu/data/amazon/productGraph/categoryFiles/reviews_Baby_5.json.gz
+sports,35598,18357,218409,37899,40029,296337,296337,126999,123,137744485,137054564,4.0,5,0.9995465195454304,24143dfc6a718fa6e40c7615ff55d29420a613028a5e6e77088cd07ab07948db,https://snap.stanford.edu/data/amazon/productGraph/categoryFiles/reviews_Sports_and_Outdoors_5.json.gz
+clothing,39387,23033,197338,40150,41189,278677,278677,121938,24,87851095,87321313,4.0,13,0.9996928166190899,d6e65902f6f2f377e948b3a7506f18ae0181be08634c6a16fae53f393b627a8e,https://snap.stanford.edu/data/amazon/productGraph/categoryFiles/reviews_Clothing_Shoes_and_Jewelry_5.json.gz

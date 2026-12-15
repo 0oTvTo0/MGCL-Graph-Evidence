@@ -1,0 +1,9 @@
+package,version
+torch,2.11.0+cu126
+scipy,1.16.2
+numpy,2.2.6
+matplotlib,3.10.6
+psutil,7.2.2
+scikit-learn,1.7.2
+requests,2.32.5
+Python,3.13.7

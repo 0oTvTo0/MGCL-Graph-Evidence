@@ -1,0 +1,73 @@
+id,tool,evidence,zero,few,verified,overridden,route_input,route_output,route_ms,graph_input,graph_ms,zero_input,zero_ms,agent_ms
+baby-B-01,mutual,"Layer 1: none. Layer 2: A->B, B->A. Layer 3: none.",False,False,True,True,125,11,3740.276,99,1333.119,78,110.284,5126.82
+baby-B-02,mutual,"Layer 1: none. Layer 2: none. Layer 3: A->B, B->A.",False,False,True,True,129,11,144.184,99,97.016,78,68.273,300.038
+baby-B-03,mutual,"Layer 1: none. Layer 2: B->A. Layer 3: A->B, B->A.",False,False,True,True,127,11,132.361,101,64.616,78,73.427,258.817
+baby-B-04,mutual,"Layer 1: none. Layer 2: A->B, B->A. Layer 3: none.",False,False,True,True,129,11,131.117,99,84.017,78,86.471,280.419
+baby-B-05,overlap,Connected layers: 1.,False,False,False,False,126,10,129.738,47,79.658,54,71.818,268.612
+baby-B-06,overlap,"Connected layers: 2, 3.",False,False,True,True,126,10,129.032,50,72.077,57,63.587,246.704
+baby-B-07,mutual,Layer 1: none. Layer 2: A->B. Layer 3: none.,False,False,False,False,125,11,130.021,95,66.826,78,68.579,243.516
+baby-B-08,overlap,Connected layers: 1.,False,False,False,False,126,10,119.028,47,69.802,54,65.792,243.312
+baby-B-09,overlap,Connected layers: 2.,False,False,False,False,129,10,121.584,47,57.901,54,82.305,226.612
+baby-B-10,mutual,Layer 1: none. Layer 2: A->B. Layer 3: none.,False,False,False,False,129,11,128.353,95,73.471,78,67.679,266.647
+baby-B-11,mutual,Layer 1: none. Layer 2: none. Layer 3: A->B.,False,False,False,False,127,11,127.674,95,66.784,78,68.532,255.547
+baby-B-12,mutual,Layer 1: none. Layer 2: none. Layer 3: A->B.,False,False,False,False,129,11,132.35,95,69.17,78,81.2,270.852
+baby-B-13,overlap,Connected layers: 2.,False,False,False,False,126,10,132.274,47,65.75,54,64.566,255.819
+baby-B-14,overlap,"Connected layers: 1, 3.",False,True,True,False,126,10,130.189,50,68.086,57,84.428,257.921
+baby-B-15,common,Shared successors: none.,False,False,False,False,130,10,123.595,50,63.697,57,79.216,244.343
+baby-B-16,mutual,Layer 1: none. Layer 2: A->B. Layer 3: none.,False,False,False,False,130,11,153.314,95,66.902,78,67.2,278.607
+baby-B-17,common,Shared successors: none.,False,False,False,False,127,10,136.405,50,76.332,57,65.199,260.425
+baby-B-18,common,Shared successors: none.,False,False,False,False,128,10,121.699,50,63.105,57,65.346,243.009
+baby-B-19,common,Shared successors: none.,False,False,False,False,130,10,124.065,50,61.411,57,74.714,242.17
+baby-B-20,mutual,"Layer 1: A->B, B->A. Layer 2: none. Layer 3: none.",False,False,True,True,130,11,127.477,99,66.259,78,65.383,240.76
+baby-B-21,common,"Shared successors: 1, 2, 9, 10.",False,False,True,True,127,10,139.104,61,77.072,69,61.813,272.528
+baby-B-22,common,Shared successors: 3.,False,False,True,True,128,10,125.754,51,61.893,59,65.589,244.427
+baby-B-23,overlap,"Connected layers: 1, 3.",False,True,True,False,126,10,127.939,50,72.271,57,68.463,259.201
+baby-B-24,overlap,"Connected layers: 2, 3.",False,False,True,True,129,10,124.62,50,64.997,57,65.662,246.249
+sports-B-01,mutual,Layer 1: A->B. Layer 2: none. Layer 3: none.,False,False,False,False,129,11,136.563,95,71.724,78,72.135,255.559
+sports-B-02,mutual,Layer 1: none. Layer 2: none. Layer 3: A->B.,False,False,False,False,127,11,140.279,95,66.253,78,78.656,270.415
+sports-B-03,mutual,"Layer 1: A->B, B->A. Layer 2: none. Layer 3: none.",False,False,True,True,129,11,139.962,99,77.234,78,70.631,262.681
+sports-B-04,mutual,"Layer 1: none. Layer 2: none. Layer 3: A->B, B->A.",False,False,True,True,125,11,131.111,99,78.152,78,70.96,264.626
+sports-B-05,mutual,"Layer 1: A->B, B->A. Layer 2: none. Layer 3: none.",False,False,True,True,129,11,128.131,99,72.988,78,66.768,260.644
+sports-B-06,mutual,"Layer 1: none. Layer 2: none. Layer 3: A->B, B->A.",False,False,True,True,127,11,130.95,99,68.596,78,75.314,268.737
+sports-B-07,mutual,Layer 1: A->B. Layer 2: none. Layer 3: none.,False,False,False,False,129,11,127.864,95,71.868,78,73.478,256.527
+sports-B-08,overlap,Connected layers: 2.,False,False,False,False,126,10,121.649,47,62.083,54,74.537,238.06
+sports-B-09,mutual,Layer 1: none. Layer 2: none. Layer 3: A->B.,False,False,False,False,125,11,124.359,95,70.595,78,67.927,241.995
+sports-B-10,overlap,Connected layers: 1.,False,False,False,False,126,10,125.954,47,66.931,54,78.621,253.794
+sports-B-11,overlap,Connected layers: 1.,False,False,False,False,129,10,135.374,47,62.702,54,65.834,269.558
+sports-B-12,overlap,Connected layers: 1.,False,False,False,False,126,10,128.086,47,63.538,54,73.581,240.324
+sports-B-13,mutual,Layer 1: none. Layer 2: A->B. Layer 3: none.,False,False,False,False,130,11,133.713,95,66.232,78,66.261,258.428
+sports-B-14,common,Shared successors: none.,False,False,False,False,127,10,128.518,50,77.359,57,62.482,271.524
+sports-B-15,common,"Shared successors: 3, 21, 35.",False,False,True,True,128,10,128.467,59,78.228,67,83.327,276.835
+sports-B-16,common,"Shared successors: 1, 22, 29.",False,False,True,True,130,10,128.468,59,70.38,67,77.782,261.333
+sports-B-17,mutual,Layer 1: none. Layer 2: none. Layer 3: A->B.,False,False,False,False,130,11,128.437,95,80.85,78,97.372,271.248
+sports-B-18,overlap,"Connected layers: 1, 2.",False,False,True,True,126,10,117.34,50,60.873,57,66.455,236.61
+sports-B-19,common,Shared successors: none.,False,False,False,False,127,10,126.842,50,66.562,57,65.574,239.102
+sports-B-20,common,Shared successors: 25.,False,False,True,True,128,10,155.584,52,93.12,60,63.071,303.567
+sports-B-21,common,"Shared successors: 17, 33.",False,False,True,True,130,10,131.184,56,63.33,64,74.482,240.862
+sports-B-22,overlap,"Connected layers: 2, 3.",False,False,True,True,126,10,136.144,50,80.202,57,87.101,283.049
+sports-B-23,overlap,"Connected layers: 1, 2.",False,False,True,True,129,10,145.364,50,96.656,57,72.584,301.909
+sports-B-24,overlap,"Connected layers: 1, 2.",False,False,True,True,126,10,143.48,50,74.312,57,92.603,269.281
+clothing-B-01,mutual,"Layer 1: none. Layer 2: B->A. Layer 3: A->B, B->A.",False,False,True,True,127,11,137.546,101,73.18,78,77.034,259.424
+clothing-B-02,mutual,"Layer 1: A->B, B->A. Layer 2: none. Layer 3: none.",False,False,True,True,129,11,126.941,99,70.597,78,70.45,243.975
+clothing-B-03,mutual,"Layer 1: A->B, B->A. Layer 2: none. Layer 3: none.",False,False,True,True,125,11,128.988,99,64.249,78,70.094,246.938
+clothing-B-04,mutual,"Layer 1: none. Layer 2: none. Layer 3: A->B, B->A.",False,False,True,True,129,11,129.136,99,73.244,78,71.019,257.256
+clothing-B-05,overlap,Connected layers: 1.,False,False,False,False,126,10,127.214,47,81.731,54,67.707,264.789
+clothing-B-06,overlap,Connected layers: 1.,False,False,False,False,129,10,126.766,47,78.547,54,78.814,261.17
+clothing-B-07,mutual,Layer 1: A->B. Layer 2: none. Layer 3: none.,False,False,False,False,127,11,135.95,95,73.707,78,76.953,267.388
+clothing-B-08,mutual,Layer 1: none. Layer 2: none. Layer 3: A->B.,False,False,False,False,129,11,131.698,95,82.139,78,70.419,259.253
+clothing-B-09,overlap,Connected layers: 2.,False,False,False,False,126,10,117.44,47,66.961,54,86.931,245.732
+clothing-B-10,overlap,Connected layers: 3.,False,False,False,False,126,10,123.618,47,64.389,54,85.293,232.692
+clothing-B-11,mutual,Layer 1: none. Layer 2: none. Layer 3: A->B.,False,False,False,False,125,11,134.081,95,67.692,78,73.996,262.557
+clothing-B-12,common,"Shared successors: 4, 27, 28, 30, 32.",False,False,True,True,127,10,125.203,67,66.032,75,67.086,237.492
+clothing-B-13,common,"Shared successors: 2, 11, 19, 27.",False,False,True,True,128,10,124.946,63,60.082,71,65.724,230.825
+clothing-B-14,common,Shared successors: none.,False,False,False,False,130,10,138.549,50,74.227,57,78.807,264.961
+clothing-B-15,mutual,Layer 1: none. Layer 2: A->B. Layer 3: none.,False,False,False,False,129,11,132.815,95,72.539,78,71.077,256.939
+clothing-B-16,mutual,"Layer 1: none. Layer 2: none. Layer 3: A->B, B->A.",False,False,True,True,130,11,127.299,99,67.283,78,70.425,241.657
+clothing-B-17,common,Shared successors: none.,False,False,False,False,127,10,120.617,50,65.804,57,66.103,237.706
+clothing-B-18,common,Shared successors: none.,False,False,False,False,128,10,127.574,50,67.711,57,81.887,253.462
+clothing-B-19,common,"Shared successors: 2, 5, 23, 24, 30.",False,False,True,True,130,10,132.792,66,68.8,74,68.038,265.769
+clothing-B-20,mutual,"Layer 1: A->B, B->A. Layer 2: none. Layer 3: none.",False,False,True,True,130,11,130.61,99,77.124,78,66.275,269.568
+clothing-B-21,overlap,"Connected layers: 2, 3.",False,False,True,True,126,10,125.142,50,62.819,57,72.085,245.696
+clothing-B-22,overlap,"Connected layers: 1, 3.",False,True,True,False,129,10,127.516,50,62.01,57,82.06,242.874
+clothing-B-23,overlap,"Connected layers: 2, 3.",False,False,True,True,126,10,126.049,50,93.307,57,82.035,280.957
+clothing-B-24,overlap,"Connected layers: 2, 3.",False,False,True,True,126,10,123.59,50,63.418,57,78.953,260.651

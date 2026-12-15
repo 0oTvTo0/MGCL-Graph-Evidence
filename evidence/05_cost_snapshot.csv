@@ -1,0 +1,4 @@
+stage,covered_s,board_wh,peak_C,device_peak_mib,llm_tokens,cloud_cost_cny
+stage1,1189.54,16.4522,57.0,5464.0,0,0
+stage2,35894.14761900902,673.9483429222819,65.0,3139.0,0,0
+stage3,18610.81648182869,353.0370310880969,64.0,4760.0,0,0

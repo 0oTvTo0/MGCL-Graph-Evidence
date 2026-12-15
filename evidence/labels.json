@@ -1,0 +1,146 @@
+{
+  "baby-01": [
+    "mutual",
+    false
+  ],
+  "baby-02": [
+    "mutual",
+    true
+  ],
+  "baby-03": [
+    "mutual",
+    false
+  ],
+  "baby-04": [
+    "mutual",
+    true
+  ],
+  "baby-05": [
+    "overlap",
+    false
+  ],
+  "baby-06": [
+    "overlap",
+    false
+  ],
+  "baby-07": [
+    "common",
+    false
+  ],
+  "baby-08": [
+    "common",
+    false
+  ],
+  "baby-09": [
+    "common",
+    true
+  ],
+  "baby-10": [
+    "common",
+    true
+  ],
+  "baby-11": [
+    "overlap",
+    true
+  ],
+  "baby-12": [
+    "overlap",
+    true
+  ],
+  "sports-01": [
+    "mutual",
+    true
+  ],
+  "sports-02": [
+    "mutual",
+    false
+  ],
+  "sports-03": [
+    "mutual",
+    true
+  ],
+  "sports-04": [
+    "overlap",
+    false
+  ],
+  "sports-05": [
+    "overlap",
+    false
+  ],
+  "sports-06": [
+    "common",
+    false
+  ],
+  "sports-07": [
+    "common",
+    true
+  ],
+  "sports-08": [
+    "mutual",
+    false
+  ],
+  "sports-09": [
+    "common",
+    true
+  ],
+  "sports-10": [
+    "common",
+    false
+  ],
+  "sports-11": [
+    "overlap",
+    true
+  ],
+  "sports-12": [
+    "overlap",
+    true
+  ],
+  "clothing-01": [
+    "mutual",
+    false
+  ],
+  "clothing-02": [
+    "mutual",
+    true
+  ],
+  "clothing-03": [
+    "mutual",
+    false
+  ],
+  "clothing-04": [
+    "overlap",
+    false
+  ],
+  "clothing-05": [
+    "overlap",
+    false
+  ],
+  "clothing-06": [
+    "mutual",
+    true
+  ],
+  "clothing-07": [
+    "common",
+    false
+  ],
+  "clothing-08": [
+    "common",
+    false
+  ],
+  "clothing-09": [
+    "overlap",
+    true
+  ],
+  "clothing-10": [
+    "common",
+    true
+  ],
+  "clothing-11": [
+    "common",
+    true
+  ],
+  "clothing-12": [
+    "overlap",
+    true
+  ]
+}

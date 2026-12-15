@@ -1,0 +1,37 @@
+id,tool,evidence,raw,routed,verified,overridden,route_input,route_output,route_ms,graph_input,graph_ms,raw_input,raw_ms,agent_ms
+baby-01,mutual,"Directed links (A to B, B to A) by layer: [[1, 0], [0, 0], [0, 0]]",False,False,False,False,123,11,4382.4,78,2061.338,232,72.089,6512.105
+baby-02,mutual,"Directed links (A to B, B to A) by layer: [[0, 0], [0, 0], [1, 1]]",False,False,True,True,126,11,179.034,78,77.3,239,83.949,301.281
+baby-03,mutual,"Directed links (A to B, B to A) by layer: [[0, 0], [0, 0], [1, 0]]",False,False,False,False,126,11,127.972,78,78.824,239,80.204,265.459
+baby-04,mutual,"Directed links (A to B, B to A) by layer: [[1, 1], [0, 0], [0, 0]]",False,False,True,True,127,11,139.561,78,87.358,231,73.72,291.925
+baby-05,overlap,Layers with an edge in either direction: [2],False,False,False,False,129,10,130.904,54,76.664,242,77.713,251.716
+baby-06,overlap,Layers with an edge in either direction: [3],True,False,False,False,124,10,132.573,54,79.267,237,79.014,278.749
+baby-07,common,Intersection of co-interaction successor lists: [],False,False,False,False,128,10,115.584,57,82.568,241,74.415,267.066
+baby-08,common,Intersection of co-interaction successor lists: [],False,False,False,False,129,10,130.008,57,74.602,242,85.179,266.688
+baby-09,common,"Intersection of co-interaction successor lists: [2, 10]",False,False,True,True,131,10,126.258,63,78.68,239,69.931,262.088
+baby-10,overlap,Layers with an edge in either direction: [1],False,False,False,False,129,10,124.659,54,62.9,234,79.441,240.738
+baby-11,overlap,"Layers with an edge in either direction: [2, 3]",False,False,True,True,126,10,128.439,57,114.498,239,78.321,299.904
+baby-12,overlap,"Layers with an edge in either direction: [2, 3]",False,False,True,True,128,10,126.443,57,71.676,241,72.827,244.264
+sports-01,mutual,"Directed links (A to B, B to A) by layer: [[1, 1], [0, 0], [0, 0]]",False,False,True,True,126,11,129.172,78,66.24,227,71.317,242.624
+sports-02,mutual,"Directed links (A to B, B to A) by layer: [[0, 0], [0, 0], [1, 0]]",False,False,False,False,126,11,151.699,78,63.03,239,80.956,264.422
+sports-03,mutual,"Directed links (A to B, B to A) by layer: [[0, 0], [0, 1], [1, 1]]",False,False,True,True,127,11,142.406,78,68.205,240,92.179,270.532
+sports-04,overlap,Layers with an edge in either direction: [2],True,False,False,False,124,10,125.138,54,70.725,237,80.541,242.962
+sports-05,overlap,Layers with an edge in either direction: [1],False,False,False,False,126,10,121.353,54,83.417,230,76.352,260.705
+sports-06,common,Intersection of co-interaction successor lists: [],False,False,False,False,129,10,120.247,57,71.801,242,83.679,240.089
+sports-07,common,"Intersection of co-interaction successor lists: [4, 7, 34]",False,False,True,True,131,10,126.213,66,69.705,234,69.682,242.169
+sports-08,mutual,"Directed links (A to B, B to A) by layer: [[0, 0], [0, 0], [1, 0]]",False,False,False,False,123,11,131.485,78,70.092,236,68.531,259.648
+sports-09,overlap,Layers with an edge in either direction: [1],False,False,False,False,129,10,124.99,54,86.628,237,75.996,267.144
+sports-10,common,Intersection of co-interaction successor lists: [],False,False,False,False,128,10,128.418,57,64.75,241,74.609,259.773
+sports-11,overlap,"Layers with an edge in either direction: [2, 3]",False,False,True,True,128,10,141.915,57,73.253,197,75.3,266.832
+sports-12,overlap,"Layers with an edge in either direction: [1, 2]",True,False,True,True,129,10,134.248,57,68.164,238,77.44,251.655
+clothing-01,mutual,"Directed links (A to B, B to A) by layer: [[0, 0], [1, 0], [0, 0]]",False,False,False,False,126,11,131.458,78,70.739,239,70.024,268.696
+clothing-02,mutual,"Directed links (A to B, B to A) by layer: [[1, 1], [0, 0], [0, 0]]",False,False,True,True,127,11,133.479,78,89.187,192,85.233,279.928
+clothing-03,mutual,"Directed links (A to B, B to A) by layer: [[0, 0], [0, 0], [1, 0]]",True,False,False,False,123,11,123.509,78,68.082,236,73.15,239.646
+clothing-04,overlap,Layers with an edge in either direction: [1],False,False,False,False,126,10,123.851,54,79.47,234,77.196,261.467
+clothing-05,overlap,Layers with an edge in either direction: [3],False,False,False,False,128,10,126.424,54,59.334,241,80.165,252.855
+clothing-06,mutual,"Directed links (A to B, B to A) by layer: [[1, 1], [0, 0], [0, 0]]",False,False,True,True,126,11,129.574,78,65.178,230,87.647,242.431
+clothing-07,common,Intersection of co-interaction successor lists: [],False,False,False,False,131,10,117.066,57,78.455,220,74.53,253.848
+clothing-08,overlap,Layers with an edge in either direction: [2],False,False,False,False,129,10,126.159,54,68.79,226,68.041,263.947
+clothing-09,overlap,"Layers with an edge in either direction: [2, 3]",False,False,True,True,129,10,119.838,57,84.501,198,79.393,251.354
+clothing-10,common,"Intersection of co-interaction successor lists: [26, 27, 28]",False,False,True,True,128,10,125.378,68,72.288,241,74.131,257.952
+clothing-11,common,"Intersection of co-interaction successor lists: [14, 15, 25, 35]",False,False,True,True,129,10,116.135,72,106.714,238,80.912,280.951
+clothing-12,overlap,"Layers with an edge in either direction: [1, 2]",False,False,True,True,124,10,121.661,57,68.394,232,76.189,248.275

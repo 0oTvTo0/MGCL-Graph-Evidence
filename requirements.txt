@@ -1,0 +1,6 @@
+# Tested on Python 3.13.7. Install the CUDA PyTorch wheel first.
+torch==2.11.0
+numpy==2.2.6
+scipy==1.16.2
+psutil==7.2.2
+threadpoolctl==3.6.0
