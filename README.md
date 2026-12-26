@@ -44,6 +44,15 @@ On 72 follow-up questions, Graph-R1 with two examples answered 39 correctly. Too
 
 [Agent experiment](agent/README.md) · [Original traces](evidence/agent.csv) · [Follow-up traces](evidence/agent_b.csv)
 
+## Compute and workload
+
+The four workload dimensions are summarized below for context; the underlying records are in [the cost snapshot](evidence/05_cost_snapshot.csv), [training ledger](evidence/training.csv), [offline timings](evidence/08_latency.csv) and [agent traces](agent/README.md).
+
+- **Model scale.** Trainable parameters of the complete recommender were 4,471,360 (Baby), 8,296,384 (Sports) and 9,323,136 (Clothing). The separate read-only graph audit used a local Qwen3-0.6B router (Q4_K_M, roughly 752M runtime parameters) and a frozen Graph-R1-1.5B reader (1,543,714,304 parameters, bfloat16, one forward pass over two answer tokens).
+- **GPU compute.** One RTX 4060 Laptop GPU (8 GiB). The historical ranking ledger comprises 132 training runs and 17,640 epochs; sampled covered intervals amount to about 15.47 hours and an estimated 1.043 kWh of board energy, including concurrent board activity and excluding three unsampled gaps. No cloud inference fees.
+- **Language-model tokens.** The two diagnostic audit rounds (108 questions total) used 35,444 tokens across the main path and comparison calls, with about 0.595 Wh of separately metered board energy. The language models did not contribute to recommendation scores.
+- **Compute and inference efficiency.** Offline full-catalog timings per dataset (Baby / Sports / Clothing): model top-100 0.0404 / 0.1335 / 0.1748 s, graph retrieval 0.609 / 2.335 / 3.949 s, list fusion 0.0487 / 0.1421 / 0.1757 s; these have different boundaries and are not online per-query latency. Median local agent latency was 261 / 259 ms for rounds A / B. From the frozen top-100 lists, all 5,665,800 final rank positions matched on recomputation, and the 27 saved rankings reproduced within 1e-15.
+
 ## Scope and sources
 
 The ranking study used one RTX 4060 Laptop GPU. The repository includes the three-seed ranking path and selected historical aggregates. A full independent retraining of the cleaned release is still unverified. No state-of-the-art claim is made. Prior versions used the same test splits.
